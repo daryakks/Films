@@ -1,0 +1,1 @@
+export const selectFavoriteId = (state) => state.favorite.favoriteId ?? [];
